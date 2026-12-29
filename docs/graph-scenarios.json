@@ -1,0 +1,46 @@
+{
+  "title": "FastAPI / Public benchmark",
+  "repository_url": "https://github.com/Ste5anSec/fastapi-mutation-demo",
+  "provenance": "Presentation derived from existing public material. Full MatrixBound implementation is excluded.",
+  "groups": [
+    {
+      "id": "SEEDED BENCHMARK",
+      "nodes": [
+        {
+          "id": "MUTATION-CONTROL",
+          "rule": "The same regression suite should distinguish the baseline and seeded faults.",
+          "url": "https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md",
+          "source_record": {
+            "file": "README.md",
+            "revision": "4bf489ad973a771c4d015afad42352e106cf928e",
+            "basis": "existing public case summary"
+          },
+          "outcome": "Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.",
+          "limits": "Limited to the already published case summary. This graph adds no new execution evidence.",
+          "scenarios": [
+            {
+              "kind": "normal",
+              "label": "Baseline application.",
+              "expected": "All ten baseline tests pass.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md"
+              ]
+            },
+            {
+              "kind": "negative",
+              "label": "Application with five deliberate faults.",
+              "expected": "The suite detects the seeded faults.",
+              "state": "source_review",
+              "result_note": "No target rerun in this documentation update. Basis: source review.",
+              "evidence": [
+                "https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

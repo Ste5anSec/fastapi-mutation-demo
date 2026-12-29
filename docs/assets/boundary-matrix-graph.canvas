@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "ba29297b6c4f8486",
+      "type": "text",
+      "x": 0,
+      "y": -230,
+      "width": 1700,
+      "height": 170,
+      "text": "# FastAPI / Public benchmark / Boundary graph\n\nGreen: normal · Pink: negative · Color is not pass/fail.\nPLANNED: execution unconfirmed. Lines show catalog membership.\nOpen GRAPH.md for the picture; select a scenario to read its source and result."
+    },
+    {
+      "id": "d72ed5e036c8735c",
+      "type": "text",
+      "x": 485,
+      "y": 611,
+      "width": 390,
+      "height": 150,
+      "text": "## MUTATION-CONTROL\nSEEDED BENCHMARK\n\nThe same regression suite should distinguish the baseline and seeded faults.\n\n[Source](https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md)",
+      "color": "#62cdeb"
+    },
+    {
+      "id": "a33baa1d885deab2",
+      "type": "text",
+      "x": 950,
+      "y": 436,
+      "width": 390,
+      "height": 170,
+      "text": "**NORMAL · PUBLIC SUMMARY**\n\nBaseline application.\n\nExpected: All ten baseline tests pass.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md)",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "4734401db72dbf15",
+      "type": "text",
+      "x": 950,
+      "y": 836,
+      "width": 390,
+      "height": 170,
+      "text": "**NEGATIVE · PUBLIC SUMMARY**\n\nApplication with five deliberate faults.\n\nExpected: The suite detects the seeded faults.\n\nResult: No target rerun in this documentation update. Basis: source review.\n\nRule outcome: Published benchmark reports ten baseline passes and all five faults detected. No new vulnerability claim.\n\nLimits: Limited to the already published case summary. This graph adds no new execution evidence.\n\n[Evidence](https://github.com/Ste5anSec/fastapi-mutation-demo/blob/4bf489ad973a771c4d015afad42352e106cf928e/README.md)",
+      "color": "#ef83ae"
+    }
+  ],
+  "edges": [
+    {
+      "id": "fe2f128be594af8c",
+      "fromNode": "d72ed5e036c8735c",
+      "fromSide": "right",
+      "toNode": "a33baa1d885deab2",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#53d9b0",
+      "label": "PUBLIC SUMMARY"
+    },
+    {
+      "id": "265a4a473ebb4b46",
+      "fromNode": "d72ed5e036c8735c",
+      "fromSide": "right",
+      "toNode": "4734401db72dbf15",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#ef83ae",
+      "label": "PUBLIC SUMMARY"
+    }
+  ]
+}
